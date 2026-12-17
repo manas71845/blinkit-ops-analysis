@@ -963,6 +963,7 @@ Together the three patterns hold 659 of 4947 orders (13.3%) and 468 of 1155 late
 
 - **Hypothesis:** In each of the three bottleneck patterns the delay comes from one stage only.
 - **Test:** Part B task 7 (`analysis.py`), stage excesses over the all-orders means (pick 3.86 min, ride 5.40 min).
+- **Numbers:** Pick excess +3.73 / −0.28 / +0.97 minutes; ride excess +0.05 / +2.92 / −0.25 minutes.
 
 **Output (Numbers, markdown table):**
 
@@ -980,6 +981,7 @@ Two patterns are picking problems inside the store and one is a riding problem o
 
 - **Hypothesis:** Fresh Produce orders are slow in every cluster, not in one place only.
 - **Test:** `-- D1-H2` query in `queries.sql`, computed outside the Koramangala-HSR Afternoon cell.
+- **Numbers:** Fresh Produce had 8.5% compliance (51.4 percentage points below the cell's overall comparison baseline); other categories had 77.4% compliance.
 
 **Query:**
 
@@ -1013,6 +1015,7 @@ Outside the Koramangala-HSR Afternoon cell, Fresh Produce is no slower than any 
 
 - **Hypothesis:** The three bottleneck patterns explain the fall in compliance between weeks 1-2 and weeks 7-8 in both cities.
 - **Test:** Part B task 8 (`analysis.py`).
+- **Numbers:** Mumbai outside-pattern compliance fell 10.2 percentage points; Bengaluru outside-pattern compliance fell 11.1 percentage points.
 
 **Output (Numbers, markdown table):**
 
