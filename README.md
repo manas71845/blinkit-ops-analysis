@@ -24,10 +24,13 @@ Analysis of eight weeks of synthetic order data (Mumbai and Bengaluru) to find w
 6. [D2 — Dashboard specification](#d2--dashboard-specification)
 7. [D3 — Prioritised fixes](#d3--prioritised-fixes)
 
+   
+
 # Setup and reproduction
 
 - Python version: Python 3.13.1
 - MySQL version: MySQL 8.0.46 for Win64 on x86_64 (MySQL Community Server - GPL)
+
 
 ### Execution order
 
@@ -36,6 +39,7 @@ Analysis of eight weeks of synthetic order data (Mumbai and Bengaluru) to find w
 3. `load_data.sql` — executed in the same session with `blinkit_ops` as the default schema to populate the tables.
 4. `queries.sql` — executed one query at a time in MySQL Workbench to reproduce the SQL analysis results.
 5. `python analysis.py` — reproduces the Python delivery segmentation, compliance statistics, bottleneck identification, stage/category analysis, and weekly trends.
+
 
 ### Dataset generation
 
