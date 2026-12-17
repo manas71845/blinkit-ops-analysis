@@ -953,7 +953,7 @@ Share of all late orders = late orders ÷ 1155 (C9b) × 100.
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | Andheri-Bandra West | Mumbai | Evening | 294 | 9.2 | 267 | 23.1 | picking | no |
 | 2 | Whitefield-Marathahalli | Bengaluru | Morning | 151 | 23.8 | 115 | 10.0 | riding | no |
-| 3 | Koramangala-HSR | Bengaluru | Afternoon | 214 | 59.8 | 86 | 7.4 | picking | yes (Fresh Produce) |
+| 3 | Koramangala-HSR | Bengaluru | Afternoon | 214 | 59.8 | 86 | 7.4 | picking | yes |
 
 Together the three patterns hold 659 of 4947 orders (13.3%) and 468 of 1155 late orders (40.5%).
 
