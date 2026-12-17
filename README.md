@@ -907,7 +907,7 @@ Among store_id, category_id, order_hour and day_part, day_part has the lowest se
 CREATE INDEX idx_orders_store_hour ON orders (store_id, order_hour);
 SHOW INDEX FROM orders;
 ```
-**Note:** The `CREATE INDEX` statement was executed once to create the composite index. If the query file is run again, skip this statement if the index already exists to avoid a duplicate-index error.
+--Note: The `CREATE INDEX` statement was executed once to create the composite index. If the query file is run again, skip this statement if the index already exists to avoid a duplicate-index error.
 
 **Output (markdown table):**
 
