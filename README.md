@@ -14,17 +14,6 @@ Analysis of eight weeks of synthetic order data (Mumbai and Bengaluru) to find w
 | `analysis.py` | Python segmentation analysis |
 ---
 
-## Table of Contents
-
-1. [Setup and reproduction](#setup-and-reproduction)
-2. [Part A](#part-a)
-3. [Part B output](#part-b-output)
-4. [Part C](#part-c)
-5. [D1 — Diagnosis](#d1--diagnosis)
-6. [D2 — Dashboard specification](#d2--dashboard-specification)
-7. [D3 — Prioritised fixes](#d3--prioritised-fixes)
-
-   
 
 # Setup and reproduction
 
