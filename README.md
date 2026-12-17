@@ -5,12 +5,13 @@ Analysis of eight weeks of synthetic order data (Mumbai and Bengaluru) to find w
 **Repository contents**
 
 | File | Purpose |
-├── README.md          - Results, diagnosis, dashboard specification and fixes
-├── generate_data.py   - Seeded data generator (unchanged)
-├── load_data.sql      - Generated INSERT statements
-├── schema.sql         - Database and table definitions
-├── queries.sql        - All SQL queries, labelled
-└── analysis.py        - Python segmentation analysis
+|---|---|
+| `README.md` | Results, diagnosis, dashboard spec, fixes |
+| `generate_data.py` | Seeded data generator (unchanged) |
+| `load_data.sql` | Generated INSERT statements |
+| `schema.sql` | Database and table definitions |
+| `queries.sql` | All SQL queries, labelled |
+| `analysis.py` | Python segmentation analysis |
 ---
 
 ## Table of Contents
