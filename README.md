@@ -883,7 +883,7 @@ Among store_id, category_id, order_hour and day_part, day_part has the lowest se
 
 ```sql
 -- C10b
---CREATE INDEX idx_orders_store_hour ON orders (store_id, order_hour);
+CREATE INDEX idx_orders_store_hour ON orders (store_id, order_hour);
 SHOW INDEX FROM orders;
 ```
 --(The `CREATE INDEX` statement was run once; in `queries.sql` it is kept as a comment so the file can be re-run without a duplicate-index error.)
