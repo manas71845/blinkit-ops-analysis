@@ -982,8 +982,7 @@ Two patterns are picking problems inside the store and one is a riding problem o
 
 - **Hypothesis:** Fresh Produce orders are slow in every cluster, not in one place only.
 - **Test:** `-- D1-H2` query in `queries.sql`, computed outside the Koramangala-HSR Afternoon cell.
-- **Numbers:** Fresh Produce had 8.5% compliance (51.4 percentage points below the cell's overall comparison baseline); other categories had 77.4% compliance.
-
+- **Numbers:** Outside the Koramangala-HSR Afternoon cell, Fresh Produce had 1,087 orders at 77.4% compliance and all other categories had 3,646 orders at 77.4%.    Difference: 0.0 points.
 **Query:**
 
 ```sql
