@@ -166,7 +166,7 @@ FROM orders;
 -- C10b
 
 CREATE INDEX idx_orders_store_hour ON orders (store_id, order_hour);
-**Note:** The `CREATE INDEX` statement was executed once to create the composite index. If the query file is run again, skip this statement if the index already exists to avoid a duplicate-index error.
+--The `CREATE INDEX` statement was executed once to create the composite index. If the query file is run again, skip this statement if the index already exists to avoid a duplicate-index error.
 SHOW INDEX FROM orders;
 
 
