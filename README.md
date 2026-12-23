@@ -997,7 +997,7 @@ GROUP BY grp;
 | All other categories | 3646 | 77.4 |
 | Fresh Produce | 1087 | 77.4 |
 
-- **Verdict:** **Rejected.** The difference is 0.0 points, under the 2-point limit.
+- **Verdict:** **Rejected.** The difference is 0.1 points, under the 2-point limit.
 
 Outside the Koramangala-HSR Afternoon cell, Fresh Produce is no slower than any other category, so its weak overall compliance (73.1%) comes from that single cell, not from every cluster.
 
@@ -1012,13 +1012,13 @@ Outside the Koramangala-HSR Afternoon cell, Fresh Produce is no slower than any 
 | city | weeks 1-2 → 7-8, all orders | fall (all) | weeks 1-2 → 7-8, outside the three patterns | fall (outside) | points of the fall that disappear |
 |---|---|---|---|---|---|
 | Mumbai | 80.8% → 66.7% | 14.2 | 87.7% → 77.5% | 10.2 | 4.0 |
-| Bengaluru | 84.9% → 72.6% | 12.2 | 89.1% → 78.0% | 11.1 | 1.1 |
+| Bengaluru | 84.9% → 72.6% | 12.2 | 89.1% → 78.0% | 11.1 | 1.2 |
 
 Falls are computed from unrounded compliance values, so they can differ by 0.1 from the difference of the rounded figures shown.
 
 - **Verdict:** **Rejected** for both cities. Outside the three patterns the fall is 10.2 points in Mumbai and 11.1 in Bengaluru, both above the 5-point threshold.
 
-Removing the three patterns takes away only 4.0 of Mumbai's 14.2 points and 1.1 of Bengaluru's 12.2 points. A large decline remains that the three fixes will not address, so the network-wide slide needs separate investigation.
+Removing the three patterns takes away only 4.0 of Mumbai's 14.2 points and 1.2 of Bengaluru's 12.2 points. A large decline remains that the three fixes will not address, so the network-wide slide needs separate investigation.
 
 ## Diagnosis summary
 
